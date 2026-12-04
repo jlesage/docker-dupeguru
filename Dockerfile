@@ -20,7 +20,7 @@ COPY src/dupeguru /build
 RUN /build/build.sh "$DUPEGURU_URL"
 
 # Pull base image.
-FROM jlesage/baseimage-gui:alpine-3.20-v4.15.1
+FROM jlesage/baseimage-gui:alpine-3.20-v4.15.2
 
 ARG DUPEGURU_VERSION
 ARG DOCKER_IMAGE_VERSION
